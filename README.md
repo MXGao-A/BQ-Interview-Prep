@@ -136,3 +136,24 @@ My goal is to communicate complex ideas in a way that is both clear and efficien
 - What is something you are currently working on?
 - What professional skills would you like to develop?
 - What is one thing you would like to change about yourself?
+
+---
+
+## What Are Your Career Goals:
+
+In the short term, I want to learn how quantitative research is applied in real trading environments. Through my previous internships and independent projects, I've gained experience in developing and backtesting strategies. However, I still have a lot to learn about how to turn research ideas into strategies that can actually be traded.
+
+I also hope to work with experienced researchers and traders, learn from their approaches, and improve my understanding of financial markets.
+
+In the long term, I want to become someone who can independently take responsibility for a strategy, from developing the initial idea to implementing it and managing its risks.
+
+Ultimately, my goal is to develop strategies that can consistently generate returns while managing risk effectively.
+
+**可以解决这些问题：**
+
+- What are your short-term and long-term career goals?
+- Where do you see yourself in five years?
+- What are your career aspirations?
+- What do you hope to gain from this internship? (Focus on short-term goals.)
+- How do you define professional success?
+- What kind of quantitative researcher or trader do you want to become?
