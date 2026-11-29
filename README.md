@@ -39,3 +39,24 @@ For me, being able to combine intellectual curiosity with real financial impact 
 - What do you find most interesting about quantitative research?
 - What do you enjoy about alpha research?
 - Why do you want to pursue a career in quantitative research?
+
+---
+
+## Why Quantitative Trading:
+
+There are two main reasons why I'm interested in quantitative trading.
+
+First, I enjoy the direct connection between my decisions and financial outcomes. I find it exciting to make trading decisions based on data and see how those decisions translate into actual P&L.
+
+Second, I think predicting the market is only part of the challenge. Even if you have a good signal, you still need to decide when to trade, how much to trade, and how to manage risk and transaction costs.
+
+During the IMC Prosperity trading competition, I had the opportunity to explore these problems through market-making and options strategies. That experience made me more interested in turning quantitative ideas into practical trading strategies.
+
+**可以解决这些问题：**
+
+- Why quantitative trading?
+- Why do you want to become a quantitative trader?
+- What attracts you to trading?
+- What motivates you as a trader?
+- Why are you interested in proprietary trading?
+- What do you find most interesting about quantitative trading?
