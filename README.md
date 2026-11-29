@@ -195,3 +195,80 @@ I believe JPMorgan would be a great place for me to apply my technical skills wh
 - What do you hope to gain from working here?
 
 For company-specific questions, add one or two verified details about the firm and the particular desk. The JPMorgan example is intended for Markets Quantitative Research, not every JPMorgan role.
+
+---
+
+# Behavioral Story Bank
+
+## Story 01: IMC Prosperity — Teamwork, Conflict and Persuasion
+
+One example comes from the IMC Prosperity trading competition, where I worked with three other teammates to develop trading strategies.
+
+When we were developing our options strategy, one of my teammates suggested a mean-reversion approach because it performed very well in backtests. However, I was concerned that the strategy might be overfitted.
+
+Instead of directly rejecting his idea, I tested different window sizes and Z-score thresholds. I found that even small changes in these parameters could turn a profitable strategy into a losing one.
+
+I acknowledged his initial results and explained my concerns. Based on a hint provided by the competition organizers, I also developed an alternative strategy using the volatility smile. I then compared the two strategies and showed him that the alternative was less sensitive to parameter changes while still performing well in backtests.
+
+After reviewing the results, my teammate agreed to use the new approach. Our team eventually finished 223rd out of 12,620 teams, placing in the top 1.8%.
+
+This experience taught me that using data and evidence is often the best way to resolve disagreements. I also learned that when I identify a problem, I should try to offer a solution rather than simply criticize the existing approach.
+
+### STAR keywords
+
+- Situation: IMC Prosperity, team of four, options strategy.
+- Task: Find a profitable and robust strategy while resolving disagreement.
+- Action: Parameter sensitivity tests; acknowledge teammate's results; develop volatility-smile alternative based on organizer hint; compare strategies.
+- Result: Agreement, more stable backtest performance, team ranking 223/12,620 (top 1.8%).
+- Reflection: Evidence over opinions; robustness over a single backtest; offer solutions.
+
+**可以解决这些问题：**
+
+- Tell me about a time you disagreed with a teammate. (Disagreement)
+- Tell me about a time you resolved a conflict. (Agreement)
+- Tell me about a time you persuaded someone. (Evidence)
+- Tell me about a time you influenced a decision. (Decision-making)
+- Describe a successful teamwork experience. (Collaboration)
+- Tell me about a time you took initiative. (Alternative strategy)
+- Tell me about a time you challenged an existing idea. (Overfitting concern)
+- Tell me about a time you demonstrated critical thinking. (Sensitivity analysis)
+- Describe a difficult decision you made. (Profitability vs robustness)
+- Tell me about a time you solved a complex problem. (Volatility smile)
+- Tell me about a time you demonstrated leadership. (Influence without claiming a formal leadership position)
+- Tell me about a time you used data to make a decision. (Comparison)
+
+### Follow-up Questions
+
+**Q1. Why did you think the original strategy was overfitted?**
+
+The strategy was highly sensitive to its parameters, especially the window size and Z-score threshold. Small changes could turn positive returns into negative returns. This suggested that its performance might depend more on the specific parameter settings than on a reliable market pattern.
+
+**Q2. How did you make sure your teammate didn't feel criticized?**
+
+I acknowledged that his initial backtest results were promising. I focused on the potential weakness of the strategy rather than criticizing his work. I also offered an alternative approach so that we could compare both ideas objectively.
+
+**Q3. How did your volatility smile strategy work?**
+
+I fitted a quadratic curve to the relationship between moneyness and implied volatility using historical data. I then compared the observed implied volatility with the fitted value to identify potential mispricing. Options with relatively low implied volatility were potential buying opportunities, while those with relatively high implied volatility were potential selling opportunities.
+
+**Q4. Why was your alternative strategy more robust?**
+
+Based on our backtests, its performance was less sensitive to changes in parameter settings. It also had a clearer financial intuition because it was based on the relationship between moneyness and implied volatility.
+
+**Q5. What would you have done if your teammate still disagreed?**
+
+I would have suggested agreeing on a common evaluation framework, including profitability, parameter stability, and risk. We could then compare both strategies under the same conditions and make a decision together.
+
+**Q6. What would you do differently next time?**
+
+I would establish the evaluation criteria earlier, before developing individual strategies. That would help the team compare different approaches more objectively and avoid disagreements based only on backtest returns.
+
+**Q7. What was your individual contribution?**
+
+My main contribution in this situation was identifying the parameter sensitivity of the original strategy, developing the volatility-smile alternative, and presenting the comparison to help the team make a decision.
+
+**Q8. Did your strategy contribute to your team's final ranking?**
+
+It was one of several strategies used by our team. Our final ranking was the result of everyone's contributions, so I wouldn't attribute the entire result to my own strategy.
+
+**Technical boundaries:** Parameter sensitivity suggests overfitting risk; it does not prove the alternative is free from overfitting. Verify exact parameter ranges, trading thresholds, and strategy-level P&L before quoting them. Do not attribute the entire competition ranking to one strategy.
