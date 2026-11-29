@@ -6,7 +6,7 @@ I initially became interested in finance because I was curious about how to make
 
 What attracted me to quantitative finance was the ability to analyze large amounts of data and identify patterns that might be difficult to discover through traditional analysis.
 
-I also really enjoy the research process. I can come up with an investment idea, turn it into a quantitative model, and test it against historical data to see whether my intuition is correct.
+I also really enjoy the research process. I can come up with an investment idea, turn it into a quantitative model, and test it against historical data to see whether my intuition is correct. For example, during my previous internships, I enjoyed testing whether patterns in order-flow data could predict future stock returns.
 
 For me, the most exciting part is finding meaningful patterns in the market and turning them into strategies that can actually make money.
 
@@ -60,3 +60,26 @@ During the IMC Prosperity trading competition, I had the opportunity to explore 
 - What motivates you as a trader?
 - Why are you interested in proprietary trading?
 - What do you find most interesting about quantitative trading?
+
+---
+
+## Why Should We Hire You:
+
+I think there are three reasons why I would be a good fit for this role.
+
+First, I have practical quantitative research experience. During my internships at Elyon and Redwall, I worked with large amounts of market data and developed alpha signals to predict stock returns.
+
+Second, I can work through the entire research process independently, from data processing and model development to testing and evaluating the results. For example, in my SPX options project, I built a pipeline from raw option quotes to volatility surface construction and Heston model calibration.
+
+Third, I care about the reliability of research results. In my US equity research project, I found that micro-cap stocks had stronger predictive signals, but much of that advantage disappeared after accounting for trading costs. This taught me to look beyond backtest performance and consider whether a strategy is actually tradable.
+
+I believe this combination of practical experience, technical skills, and research judgment would allow me to contribute to the team.
+
+**可以解决这些问题：**
+
+- Why should we hire you?
+- Why are you a good fit for this role?
+- What makes you a strong candidate for this position?
+- What can you bring to our team?
+- What sets you apart from other candidates?
+- How does your background prepare you for this role?
