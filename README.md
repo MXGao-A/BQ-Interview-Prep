@@ -157,3 +157,41 @@ Ultimately, my goal is to develop strategies that can consistently generate retu
 - What do you hope to gain from this internship? (Focus on short-term goals.)
 - How do you define professional success?
 - What kind of quantitative researcher or trader do you want to become?
+
+---
+
+## Why This Firm:
+
+### General version
+
+There are three main reasons why I'm interested in your firm.
+
+First, I'm attracted to your research-driven culture. I enjoy working in an environment where investment and trading decisions are based on data, careful research, and continuous testing.
+
+Second, I would love to work with talented researchers and traders. I believe working with people who have different perspectives and strong technical backgrounds would help me learn faster and become a better quantitative researcher.
+
+Finally, I'm particularly interested in how your firm connects research with actual trading. Through my previous internships and independent projects, I've gained experience in developing quantitative strategies, and I would like to learn more about how these ideas are implemented in real markets.
+
+I believe your firm would be a great place for me to contribute my skills while continuing to grow professionally.
+
+### Sell-side version: JPMorgan Markets Quantitative Research
+
+I'm particularly interested in JPMorgan because of the opportunity to apply quantitative research to real financial problems across different markets and asset classes.
+
+For example, in my independent SPX options project, I worked on volatility surface construction and Heston model calibration. This experience made me more interested in how quantitative models are used in derivatives pricing, trading, and risk management.
+
+I'm also attracted to the opportunity to work with experienced quantitative researchers and traders. I would like to learn how quantitative models are developed and implemented in a large financial institution.
+
+I believe JPMorgan would be a great place for me to apply my technical skills while developing a deeper understanding of financial markets.
+
+**可以解决这些问题：**
+
+- Why are you interested in working for our firm?
+- Why do you want to join us?
+- What attracts you to our company?
+- What are you looking for in your next employer?
+- What kind of work environment do you prefer?
+- Why did you apply for this internship?
+- What do you hope to gain from working here?
+
+For company-specific questions, add one or two verified details about the firm and the particular desk. The JPMorgan example is intended for Markets Quantitative Research, not every JPMorgan role.
