@@ -83,3 +83,56 @@ I believe this combination of practical experience, technical skills, and resear
 - What can you bring to our team?
 - What sets you apart from other candidates?
 - How does your background prepare you for this role?
+
+---
+
+## What Are Your Greatest Strengths:
+
+I would say my two greatest strengths are critical thinking and self-motivation.
+
+First, I tend to question results rather than simply accept them. For example, during the IMC trading competition, one of our strategies performed very well in backtests. However, I tested different parameter settings and found that the results were quite sensitive to small changes. I then suggested an alternative approach that was more robust.
+
+Second, I'm highly self-motivated. Outside of my coursework and internships, I enjoy working on independent research projects, such as volatility modelling and LLM-based alpha discovery. Whenever I come across an interesting idea, I like to explore it further and test it myself.
+
+I believe these two qualities help me continuously improve as a quantitative researcher.
+
+**可以解决这些问题：**
+
+- What are your greatest strengths?
+- What are two qualities that make you a strong candidate?
+- How would you describe yourself?
+- What makes you different from other candidates?
+- What qualities make you a good quantitative researcher?
+- How would your teammates describe you? (Adapt the opening and ensure it reflects actual feedback or experience.)
+
+---
+
+## What Is Your Greatest Weakness:
+
+### Option 1: Taking on too many research directions
+
+One weakness I've noticed is that I sometimes try to explore too many research ideas at the same time.
+
+I'm interested in several areas of quantitative finance, including alpha research, portfolio optimization, and volatility modelling. Sometimes, when I come across a new idea, I start exploring it before finishing my current project.
+
+I've realized that this can make it difficult to use my time efficiently. To improve, I'm working on setting clearer priorities and defining specific research goals before starting a new project.
+
+This helps me stay focused and spend more time on the ideas that are most worth pursuing.
+
+### Option 2: Providing too much technical detail
+
+One area I'm working on is communicating complex ideas more clearly.
+
+When I explain a technical problem, I sometimes provide more details than necessary because I want the other person to fully understand my reasoning. However, I've realized that too much information can make it harder for people to understand the main point.
+
+I'm working on improving this by starting with the key conclusion, explaining why it matters, and then providing technical details depending on the audience.
+
+My goal is to communicate complex ideas in a way that is both clear and efficient.
+
+**可以解决这些问题：**
+
+- What is your greatest weakness?
+- What areas do you need to improve?
+- What is something you are currently working on?
+- What professional skills would you like to develop?
+- What is one thing you would like to change about yourself?
