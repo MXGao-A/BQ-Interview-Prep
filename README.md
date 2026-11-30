@@ -1,5 +1,36 @@
 # BQ Interview Preparation
 
+## Self Introduction:
+
+I'm currently pursuing a master's degree in Financial Engineering at Columbia University. Before that, I studied Finance and Data Science at the University of Sydney.
+
+My main interest is quantitative research, particularly alpha research and systematic investing.
+
+During my previous internships at Elyon and Redwall, I worked with high-frequency market data, developed alpha signals, and applied machine learning models to stock return prediction.
+
+Outside of my internships and coursework, I also work on independent quantitative research projects. For example, I've conducted research on cross-sectional stock selection in the US equity market and explored how LLMs can be used for alpha discovery.
+
+Through these experiences, I've developed a strong interest in finding meaningful market signals and turning research ideas into practical trading strategies.
+
+That's why I'm looking for an opportunity to further develop my quantitative research skills and contribute to real investment and trading decisions.
+
+### Keywords
+
+- Education: Columbia MFE; Sydney Finance & Data Science.
+- Interest: Alpha research; systematic investing.
+- Internships: Elyon; Redwall; high-frequency data; alpha signals; ML.
+- Projects: US equity research; LLM alpha discovery.
+- Motivation: Research to tradable strategies.
+- Goal: Contribute, learn, real investment decisions.
+
+**可以解决这些问题：**
+
+- Tell me about yourself.
+- Walk me through your background.
+- Could you briefly introduce yourself?
+
+---
+
 ## Why Quant Finance:
 
 I initially became interested in finance because I was curious about how to make money in financial markets and whether market movements could be predicted.
