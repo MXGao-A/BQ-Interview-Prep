@@ -276,6 +276,61 @@ Market making focuses on providing liquidity and capturing the bid-ask spread wh
 
 ---
 
+## Why Barclays?
+
+There are three main reasons why I'm interested in Barclays.
+
+First, Barclays has an established electronic trading business and its own electronic trading platform, BARX. Given my previous experience in quantitative research, I'm excited about the opportunity to apply my knowledge to real trading problems in an institutional environment.
+
+Second, I want to work with experienced traders, quantitative researchers and developers. Most of my previous experience has focused on signal research and strategy development. I would like to gain a better understanding of how these research ideas are implemented in real trading systems.
+
+Finally, Hong Kong is one of the places where I would like to develop my long-term career. I'm interested in Asian financial markets, and I believe working at a global investment bank like Barclays would give me valuable exposure to different markets and trading environments.
+
+These are the main reasons why I think this opportunity is a good fit for both my background and my career goals.
+
+### Keywords
+
+- Business: established electronic trading business, BARX.
+- Background: quantitative research to real trading problems.
+- People: traders, quants and developers.
+- Learning: signal research to trading implementation.
+- Location: Hong Kong, Asian financial markets.
+- Conclusion: background and long-term career goals.
+
+### Follow-up Questions
+
+**1. What do you know about Barclays?**
+
+Barclays is a global bank with a strong investment banking and markets business. I'm particularly interested in its electronic trading business, where quantitative research and technology are used to improve trading decisions and execution.
+
+**2. What do you know about BARX?**
+
+BARX is Barclays' electronic trading platform. It provides electronic trading services to institutional clients and uses technology to support efficient trade execution.
+
+**3. Why Barclays rather than other investment banks?**
+
+I'm particularly attracted to this programme because it combines quantitative research, trading and technology. I also like that the role focuses on solving real business problems, which is closely aligned with what I want to learn at this stage of my career.
+
+**4. Why Hong Kong?**
+
+Hong Kong is a major financial centre in Asia. I'm interested in Asian financial markets and would like to build my long-term career in this region while working in an international environment.
+
+**5. What do you expect to learn from this internship?**
+
+I want to learn how quantitative models are used in real trading environments, particularly how traders manage execution costs, liquidity and risk. I also want to understand how researchers and developers work together to implement trading strategies.
+
+**6. Why sell-side rather than buy-side?**
+
+Most of my previous research has focused on generating alpha. I'm also interested in understanding how institutional orders are executed and how trading algorithms can improve execution quality. I think working on the sell-side would give me valuable exposure to these problems.
+
+### References and boundaries
+
+- [Official Hong Kong Electronic Trading Associate 2027 job description](https://search.jobs.barclays/job/hong-kong/electronic-trading-associate-summer-internship-programme-2027-hong-kong/13015/97173677472)
+- [Barclays Live / BARX](https://nowqa.barclays.com/BC_S/html/ContactUs.html)
+- Specific desk, asset class and internship assignments are not confirmed; avoid claiming them.
+
+---
+
 # Behavioral Story Bank
 
 ## Story 01: IMC Prosperity — Teamwork, Conflict and Persuasion
