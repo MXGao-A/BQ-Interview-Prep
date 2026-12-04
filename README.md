@@ -229,6 +229,53 @@ For company-specific questions, add one or two verified details about the firm a
 
 ---
 
+## Why Electronic Trading?
+
+I'm interested in electronic trading for three main reasons.
+
+First, I'm interested in market microstructure. During one of my previous internships, I worked with high-frequency market data and explored how order flow could help predict short-term price movements. That experience made me curious about how trading activity affects market prices.
+
+Second, I enjoy turning research ideas into actual trading strategies. I don't want to just build a model that performs well in a backtest. I also want to understand how to use that model in real trading.
+
+Finally, I'm interested in execution optimization. Even with the same trading signal, when you trade, how much you trade, and how you execute your orders can make a significant difference to the final performance.
+
+I think electronic trading is a great opportunity to combine these interests and develop strategies that are both theoretically sound and practical in real markets.
+
+### Keywords
+
+- Market microstructure: high-frequency data, order flow, short-term price movements.
+- Research to trading: beyond backtests, practical trading decisions.
+- Execution optimization: same signal, different timing, size and execution, different P&L.
+- Conclusion: theoretically sound and practical.
+
+### Follow-up Questions
+
+**1. What is electronic trading?**
+
+Electronic trading uses computer systems and algorithms to make or execute trading decisions. Its goal can be to capture trading opportunities, provide liquidity, or improve execution quality.
+
+**2. What is the difference between alpha generation and execution?**
+
+Alpha generation is about identifying what to trade and in which direction. Execution is about how to implement that decision while managing trading costs, market impact, and execution risk.
+
+**3. What factors affect execution quality?**
+
+I would consider the bid-ask spread, market liquidity, order size, volatility, market impact, and the timing of execution.
+
+**4. What is market impact?**
+
+Market impact is the change in market prices caused by our own trading activity. For example, if we submit a large buy order in an illiquid market, we may push the price higher and increase our execution costs.
+
+**5. Why electronic trading rather than pure quantitative research?**
+
+I enjoy quantitative research, but I'm also interested in what happens after a signal is generated. I want to understand how research can be translated into real trading decisions and how execution affects the final performance.
+
+**6. What is the difference between market making and optimal execution?**
+
+Market making focuses on providing liquidity and capturing the bid-ask spread while managing inventory and adverse selection risks. Optimal execution focuses on completing a given order while balancing trading costs and execution risk.
+
+---
+
 # Behavioral Story Bank
 
 ## Story 01: IMC Prosperity — Teamwork, Conflict and Persuasion
