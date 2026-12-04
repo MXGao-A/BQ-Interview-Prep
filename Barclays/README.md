@@ -28,7 +28,7 @@ The interview invitation emphasizes mathematics and coding. Do not turn BQ prepa
 
 Priority: mathematics and coding first; then electronic trading concepts and resume deep dives. Suggested allocation: 40% maths, 35% coding, 15% electronic trading and project review, 10% BQ. Adjust to exam deadlines and actual weak points.
 
-Deep-dive order: Elyon → IMC → US equity → Redwall. For each, explain the objective, data, formula, implementation, validation, verified results, limitations and personal contribution. Do not volunteer LLM or SPX details until you can defend them. Prepare one genuine failure/mistake and one initiative example only if time allows; no invented outcomes.
+Deep-dive order: Elyon → IMC → US equity → Redwall. For each, explain the objective, data, formula, implementation, validation, verified results, limitations and personal contribution. Do not volunteer LLM or SPX details until you can defend them. Practice the failure/mistake story and prepare one initiative example only if time allows; no invented outcomes.
 
 ### One-screen recall sheet
 
@@ -202,31 +202,59 @@ It was one of several strategies used by our team. Our final ranking was the res
 
 **Technical boundaries:** Parameter sensitivity suggests overfitting risk; it does not prove the alternative is free from overfitting. Verify exact parameter ranges, trading thresholds, and strategy-level P&L before quoting them. Do not attribute the entire competition ranking to one strategy.
 
-### Story 02: Working Under Pressure — draft, outcome pending
+### Story 02: Failure / Mistake — Clarifying Research Objectives
 
-**Do not present this as a completed past event until the interviews and exams have actually taken place.**
+During one of my previous internships, I was asked to evaluate a set of alpha signals.
 
-Shortly before my final exams, I received interview invitations while also facing several academic deadlines. My first step was to contact the recruiters and my school to explore whether the schedules could be adjusted.
+I initially thought the goal was to find the best way to combine these signals, so I spent a lot of time testing different factor combinations and weighting methods.
 
-I then identified the overlap between interview preparation and exam preparation, particularly mathematics and programming. Instead of treating them as separate tasks, I focused on their common topics first. As the interviews approach, my plan is to focus on interview-specific preparation while protecting the time needed for imminent academic deadlines. After the interviews, I plan to shift my focus back to my remaining coursework and exams.
+However, when I presented my results to my mentor, I realized that he wanted to understand the performance of each individual signal first, including its predictive power and stability over time.
 
-#### Keywords
+I had spent time solving a problem that was not the priority at that stage.
 
-- Competing deadlines; proactive communication; shared preparation; prioritization; focused execution.
-- Result: pending; add only verified outcomes.
-- Reflection: look for overlap, focus on controllable factors, adjust priorities by deadlines.
+I went back to evaluate the individual signals and discussed the results with my mentor before moving on to more complex models.
 
-#### Follow-up practice
+Since then, I've learned to confirm the expected deliverables before starting a task and share preliminary results before spending too much time on one direction.
 
-- **How did you decide what to prioritize?** I considered the deadlines, the importance of each task, and whether the preparation could help with more than one goal.
-- **What if rescheduling is not possible?** I would focus on what I can control, combine overlapping preparation and protect time for fixed deadlines.
-- **What did you learn?** My main takeaway so far is that planning and identifying overlapping tasks can be more effective than simply working longer hours.
+**Recall:** Signal evaluation → Factor combination → Wrong priority → Individual signal testing → Clarify deliverables.
 
-### Missing stories — preparation prompts, not invented answers
+**Covers:** Failure, mistake, receiving feedback, communication, learning from experience.
 
-- Initiative / problem solving: choose a real Elyon research improvement or US equity research decision. What was the original task, what did you change, why, and what verified result followed?
-- Failure / mistake: choose a real research or coding error you personally made. Explain how you discovered it, corrected it, and changed your process.
-- Pressure: use the draft above only after the outcome is known; otherwise use another completed real example.
+**Follow-up cues:**
+
+- What was your mistake? I assumed I understood the research objective without confirming the expected deliverables.
+- How did you correct it? I evaluated the individual signals first and discussed the results before moving on to combinations.
+- What would you do differently? Confirm the priority and share preliminary results early.
+
+### Story 03: Working Under Pressure — Competing Deadlines
+
+Recently, I received interview invitations from two companies while preparing for my final exams and several coursework deadlines.
+
+One of the main challenges was that I needed to prepare for mathematics and coding while also completing my coursework within a limited period of time.
+
+I first contacted the recruiters to see whether the interview schedules could be adjusted.
+
+Then, I realized that some of the preparation overlapped with my coursework, particularly probability and programming. So instead of preparing for the exams and interviews separately, I prioritized these common topics first.
+
+I also organized my remaining tasks based on their deadlines and importance, so I could focus on the most urgent tasks first.
+
+This experience has taught me that working under pressure is not just about working longer hours. It's about setting clear priorities and finding ways to use my time more efficiently.
+
+**Recall:** Interviews + exams → Rescheduling → Identify overlap → Common topics first → Prioritize deadlines.
+
+**Covers:** Pressure, competing deadlines, time management, prioritization.
+
+**Status:** Ongoing experience. Do not claim completed exams, interview outcomes or other results that have not happened. Update with verified outcomes when available.
+
+**Follow-up cues:**
+
+- How did you prioritize? Deadlines, importance and overlap between tasks.
+- What if rescheduling was not possible? Focus on what I can control and protect time for fixed deadlines.
+- What did you learn? Combining overlapping tasks can be more effective than simply working longer hours.
+
+### Remaining optional story
+
+- Initiative / problem solving: choose a real Elyon research improvement or US equity research decision. Explain the original task, your contribution and the verified result.
 
 One genuine story can cover several questions. Change the emphasis to match the question, not the facts.
 
