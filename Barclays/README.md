@@ -238,13 +238,15 @@ Then, I realized that some of the preparation overlapped with my coursework, par
 
 I also organized my remaining tasks based on their deadlines and importance, so I could focus on the most urgent tasks first.
 
+**Result (use only once confirmed):** As a result, I managed to meet all my deadlines without compromising the quality of my work.
+
 This experience has taught me that working under pressure is not just about working longer hours. It's about setting clear priorities and finding ways to use my time more efficiently.
 
-**Recall:** Interviews + exams → Rescheduling → Identify overlap → Common topics first → Prioritize deadlines.
+**Recall:** Interviews + exams → Rescheduling → Identify overlap → Common topics first → Prioritize deadlines → Meet deadlines (once confirmed).
 
 **Covers:** Pressure, competing deadlines, time management, prioritization.
 
-**Status:** Ongoing experience. Do not claim completed exams, interview outcomes or other results that have not happened. Update with verified outcomes when available.
+**Status:** Ongoing experience. Do not claim completed exams, interview outcomes or other results that have not happened. The result above is the selected target wording; use it only after the relevant deadlines have actually been met. Until then, describe progress to date.
 
 **Follow-up cues:**
 
